@@ -3,7 +3,10 @@ from openai import OpenAI
 
 # Initialize OpenAI client
 try:
-    client = OpenAI(api_key=st.secrets['OPENAI_API_KEY'])
+    client = OpenAI(
+        base_url="https://router.huggingface.co/v1",
+        api_key=st.secrets['OPENAI_API_KEY']
+        )
 except:
     client = None
 
@@ -27,7 +30,7 @@ with st.sidebar:
 
     model = st.selectbox(
         "Model",
-        ["gpt-3.5-turbo-0125", "gpt-4", "gpt-4o-mini"],
+        ["deepseek-ai/DeepSeek-V3.2", "meta-llama/Llama-3.2-3B-Instruct","gpt2-large"],
         index=0
     )
 

@@ -10,7 +10,7 @@ if not api_key:
 
 client = OpenAI(api_key=api_key) if api_key else None
 
-model = "gpt-3.5-turbo-0125"  
+model = "deepseek-ai/DeepSeek-V3.2"  
 temperature = 0.7
 
 # Initialize session state

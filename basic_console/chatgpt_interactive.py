@@ -21,7 +21,7 @@ while True:
     messages.append({'role': 'user', 'content': user_input})
 
     completion = client.chat.completions.create(
-        model='gpt-3.5-turbo-0125',   # ✅ Fixed model name
+        model='deepseek-ai/DeepSeek-V3.2',   # ✅ Fixed model name
         messages=messages
     )
     

@@ -27,7 +27,7 @@ with st.sidebar:
     # Model selection
     model = st.selectbox(
         "AI Model:",
-        ["gpt-4o", "gpt-4-turbo", "gpt-3.5-turbo"]
+        ["deepseek-ai/DeepSeek-V3.2", "meta-llama/Llama-3.2-3B-Instruct","gpt2-large"],
     )
     
     # Domain selection
